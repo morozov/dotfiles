@@ -20,3 +20,6 @@ cursor-click-to-move = false
 
 # Do not warn on clipboard paste
 clipboard-paste-protection = false
+
+cursor-opacity = 0
+custom-shader  = "./shaders/cursor_glide.glsl"
