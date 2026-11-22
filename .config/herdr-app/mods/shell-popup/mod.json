@@ -1,0 +1,1 @@
+{ "place": "none", "title": "Shell popup", "overlay": { "kind": "popup", "width": 2, "height": 2, "frame": "none" } }
